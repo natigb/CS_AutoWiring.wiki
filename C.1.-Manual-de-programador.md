@@ -27,3 +27,6 @@ El repositorio tiene los siguientes archivos de interfaz gráfica. El principal 
 * wiring_gui.py: 
 
 <img width="1323" height="621" alt="image" src="https://github.com/user-attachments/assets/7cf131ee-74d7-482f-9504-c8abbce3d7de" />
+
+# wiring_gui.py
+
