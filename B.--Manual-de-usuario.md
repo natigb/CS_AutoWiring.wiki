@@ -1,0 +1,36 @@
+# Nuevo diagrama
+
+1. Para crear un diagrama nuevo, ir a File en la barra de menú
+
+<img alt="image" src="https://github.com/user-attachments/assets/1ef2dad1-0080-412f-b535-d52e440fe5d9" />
+
+2. Se tienen 2 posibles opciones para seleccionar el cableado:
+* **New wiring:** Si se quiere crear un nuevo diagrama y seleccionar los sensores y protocolos. Al seleccionar "New Wiring" la pestaña aparece una ventana para seleccionar el datalogger y los sensores. Se selecciona el datalogger. Se van agregando sensores con los botones de "Add Selection +". Para eliminar alguno se selecciona en el cuadro blanco de la derecha y se elimina con el botón "Delete Selected -". Una vez que se agregan todos los sensores se guarda la información con el botón "Save & Close"
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/4f31f02b-1e83-4d06-95ba-c69fd447dc27" />
+
+* **Open from Shorcut:** Si se quiere crear un diagrama a partir de los archivos generados por ShortCut. Se selcciona un archivo .DEF
+
+3. Una vez seleccionado el cableado, dar click al botón "Draw Wiring" para que aparezca la imagen del datalogger y los sensores seleccionados
+<img width="652" height="422" alt="image" src="https://github.com/user-attachments/assets/621ca4be-ea3c-4528-8960-8601def70fd4" />
+
+4. Si se quiere que aparezca un cajetín, seleccionar el checkbox "Show Title Block".
+<img width="652" height="422" alt="image" src="https://github.com/user-attachments/assets/e73a4234-629e-4509-9789-f31daa69d4ff" />
+
+5. Si se quiere agregar el diagrama de conexión de un regulador, panel solar y batería, seleccionar el checkbox "Show regulator"
+
+6. Para guardar el diagrama como una imagen (.png), dar click al botón "Save as image"
+
+7. Si se quieren agregar labels adicionales, ir a Tools > Add Tag. Estas se pueden arrastrar para moverlas y se borran con click derecho
+
+<img width="250" height="200" alt="image" src="https://github.com/user-attachments/assets/d6a218dc-7af4-4652-83bb-e10fc5f32c40" />
+
+# Editar diagrama
+
+En caso de que se requiera cambiar la conexión de algún cable a otro puerto, ir a "Tools" en la barra de menú y "Edit". El nombre de los puertos tienen la convención TipoDePuerto_NúmeroDePuerto. Para aquí para más detalle.
+
+<img width="233" height="201" alt="image" src="https://github.com/user-attachments/assets/954395b2-2ac2-4c97-9a2e-bacaa993ccf5" />
+
+# Agregar nuevo sensor
+Para agregar un nuevo sensor, dar click en Tools > Add Sensor. Por cada sensor se pueden agregar protocolos de conexión con el datalogger y por cada protocolo se agregan los cables con su color y el respectivo puerto al que está conectado. Para que se actualicen los sensores, es necesario reiniciar el programa por medio de File > Restart Program.
+
+
