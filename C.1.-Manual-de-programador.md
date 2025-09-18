@@ -28,5 +28,91 @@ El repositorio tiene los siguientes archivos de interfaz gráfica. El principal 
 
 <img width="1323" height="621" alt="image" src="https://github.com/user-attachments/assets/7cf131ee-74d7-482f-9504-c8abbce3d7de" />
 
-# wiring_gui.py
+# Wiring Functions (wiring_functions.py)
 
+## 📌 Descripción
+Procesamiento de Cableado y Auto-Wiring
+Este módulo se encarga de:
+
+- **Normalizar nombres de puertos** (por ejemplo: `GND`, `G`, `VX1`, `1H`).
+- **Leer archivos de cableado** y generar un diccionario de conexión.
+- **Asignar puertos automáticamente** según disponibilidad del datalogger.
+
+---
+
+## ⚙️ Funciones Principales
+
+### `normalize_port_name(port, ground_counter, g_counter, sensor)`
+Normaliza nombres de puerto según reglas comunes:
+
+- `GND` se convierte en `GND_1`, `G` en `G_1`.  
+- `VX1` se convierte en `VX_1`, `P1` en `P_1`, `C3` en `C_3`.  
+- `1H` se convierte en `H_1`, `2L` en `L_2`.  
+- `SW12V` se convierte en `SW_12`.  
+
+**Entrada:**  
+- `port`: nombre original del puerto.  
+- `ground_counter`, `g_counter`: contadores para puertos repetidos.  
+- `sensor`: nombre del sensor.  
+
+**Salida:**  
+- Puerto normalizado.
+
+---
+
+### `get_wiring_from_SC(filename)`
+Lee un archivo de cableado y devuelve dos elementos:  
+
+- `wiring`: un diccionario con la forma `{sensor: {puerto: color}}`.  
+- `image_name`: nombre de la imagen del datalogger detectada en el archivo.  
+
+**Formato esperado del archivo:**  
+
+- Una cabecera con `-Cableado para <Datalogger>`.  
+- Una lista de sensores, cada uno con sus puertos y colores de cable.  
+- El bloque de cableado finaliza al encontrar `-Measurement`.
+
+---
+
+### `get_auto_wiring(datalogger_ports, sensors)`
+Genera automáticamente un **mapeo de puertos** según la disponibilidad del datalogger.
+
+**Entrada:**  
+- `datalogger_ports`: diccionario de puertos del datalogger.  
+- `sensors`: diccionario con la forma `{sensor: {color: [puertos]}}`.  
+
+**Salida:**  
+- Un diccionario con la forma `{sensor: {puerto_asignado: color}}`.  
+- Si un puerto no está disponible, se marca como `(unavailable)`.
+
+---
+
+### `get_port_type(port)`
+Extrae el **tipo de puerto** a partir de un nombre de puerto normalizado.  
+Ejemplo: `"GND_1"` devuelve `"GND"`.
+
+---
+
+### `find_port_match_index(port_list, port)`
+Busca un puerto compatible en la lista de puertos disponibles y devuelve su índice.  
+
+- Si no encuentra coincidencias, devuelve `-1`.
+
+---
+
+## 📖 Ejemplo de Uso
+
+1. Leer un archivo de cableado y obtener el wiring.  
+2. Preparar la definición de sensores con sus cables y puertos posibles.  
+3. Generar un wiring automático con `get_auto_wiring`.  
+4. Usar el resultado para visualizar conexiones o integrarlo con `WiringFrame`.
+
+**Salida esperada:**  
+Un diccionario donde cada sensor está mapeado a un puerto del datalogger con su color correspondiente.  
+
+---
+
+## 📝 Notas
+- Los contadores globales `count_gnd` y `count_g` aseguran numeración única para puertos repetidos.  
+- Compatible con múltiples formatos de puerto (`VX1`, `1H`, `C3`, `RG1`, etc.).  
+- Pensado para integrarse con `WiringFrame` y mostrar las conexiones gráficamente.  
