@@ -26,5 +26,13 @@ El repositorio tiene los siguientes archivos de interfaz gráfica. El principal 
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/7cf131ee-74d7-482f-9504-c8abbce3d7de" />
 
+# Agregar un nuevo datalogger o dispositivo principal
+Si se quiere agregar un nuevo dispositivo, ya sea un datalogger, o un multiplexor, se deben realizar por medio de código, siguiendo los siguientes pasos:
+
+1. Agregar la imagen en la carpeta img
+2. Mapear los puertos de la imagen. Las coordenadas de cada puerto se deben agregar en el archivo ports_coordenates.py y son relativas a la imagen. Se puede usar el archivo coordinates.py para obtener las coordenadas del puerto y se copiar automáticamente haciendo click derecho.
+3. Agregar el dispositivo al diccionario. Esto se agrega a dataloggers en dictionary.py
+
+
 # Lógica
 En cuanto a lógica, se encuentra en el archivo wiring_functions.py que contiene las funciones que retornan el cableado que se va a dibujar utilizando el Frame creado con wiring_gui.py
