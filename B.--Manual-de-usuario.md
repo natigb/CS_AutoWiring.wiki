@@ -26,7 +26,7 @@
 
 # Editar diagrama
 
-En caso de que se requiera cambiar la conexión de algún cable a otro puerto, ir a "Tools" en la barra de menú y "Edit". El nombre de los puertos tienen la convención TipoDePuerto_NúmeroDePuerto. Para aquí para más detalle.
+En caso de que se requiera cambiar la conexión de algún cable a otro puerto, ir a "Tools" en la barra de menú y "Edit". El nombre de los puertos tienen la convención TipoDePuerto_NúmeroDePuerto. Click [aquí](https://github.com/natigb/CS_AutoWiring/wiki/D.-Anexo:-Nomenclatura-de-los-pines-de-los-Dataloggers) para ver el nombre de los pines.
 
 <img width="233" height="201" alt="image" src="https://github.com/user-attachments/assets/954395b2-2ac2-4c97-9a2e-bacaa993ccf5" />
 
