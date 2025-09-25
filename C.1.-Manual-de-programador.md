@@ -20,11 +20,11 @@ El repositorio tiene los siguientes archivos de interfaz gráfica. El principal 
 
 * title_block.py:
 
-<img width="1585" alt="image" src="https://github.com/user-attachments/assets/152e2792-0752-48fd-a3a9-3734f1ccbfb3" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/152e2792-0752-48fd-a3a9-3734f1ccbfb3" />
 
 * wiring_gui.py: 
 
-<img width="1323" height="621" alt="image" src="https://github.com/user-attachments/assets/7cf131ee-74d7-482f-9504-c8abbce3d7de" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/7cf131ee-74d7-482f-9504-c8abbce3d7de" />
 
 # Lógica
 En cuanto a lógica, se encuentra en el archivo wiring_functions.py que contiene las funciones que retornan el cableado que se va a dibujar utilizando el Frame creado con wiring_gui.py
