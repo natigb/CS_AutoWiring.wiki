@@ -39,3 +39,51 @@ Si se quiere agregar un nuevo dispositivo, ya sea un datalogger, o un multiplexo
 
 # Lógica
 En cuanto a lógica, se encuentra en el archivo wiring_functions.py que contiene las funciones que retornan el cableado que se va a dibujar utilizando el Frame creado con wiring_gui.py
+
+## wiring_functions.py
+En este archivo hay 2 funciones principales, get_wiring_from_SC y get_auto_wiring 
+
+### get_wiring_from_SC(filename)
+Esta función convierte los datos tomados de un archivo autogenerado por ShortCut a datos que pueden ser graficados utilizando el WiringFrame.
+
+**Input:** 
+* filename: un string con la ruta del archivo .DEF auto generado por ShortCut.
+
+**Output:** [wiring, image_name]
+* wiring: Son los datos que pueden ser interpretados por el WiringFrame. Tiene la siguiente forma:
+`{
+sensor_name(1):{
+datalogger_pin_name(1) : color,
+datalogger_pin_name(2) : color,...},
+sensor_name(2):{
+datalogger_pin_name(1) : color,
+datalogger_pin_name(2) : color,...}
+}
+`
+* image_name: El nombre de la imagen del datalogger que se interpretó del archivo de ShortCut
+
+### get_auto_wiring(datalogger_ports, sensors)
+**Input:**
+
+* datalogger_ports: Son los puertos y coordenadas del datalogger. Se utilizan para asignar los puertos a los sensores conectados. Se toman del archivo ports_coordenates.py. Tienen la siguiente forma:
+`
+{"image": (width, lenght), 
+"datalogger_pin_name(1)": (x, y),
+"datalogger_pin_name(2)": (x, y),...}
+`
+Los posibles datalogger_pin_name se pueden ver [aquí](https://github.com/natigb/CS_AutoWiring/wiki/D.-Anexo:-Nomenclatura-de-los-pines-de-los-Dataloggers).
+
+* sensors: Son los sensores de los que se quiere realizar el diagrama. En el programa este objeto viene como resultado del Frame de auto_gui.py. Tienen la siguiente forma:
+`
+{
+sensor_name(1):{
+color(1) : (generic_pin(1), generic_pin(2), generic_pin(3),
+color(2) : (generic_pin(1), generic_pin(2), generic_pin(3)...}
+sensor_name(2):{
+color(1) : (generic_pin(1), generic_pin(2), generic_pin(3),
+color(2) : (generic_pin(1), generic_pin(2), generic_pin(3)...}
+}
+`
+Los generic_pin se refiere a todos los posibles tipos de pin a los que se podría conectar cada cable, pueden ser: C, VX, H, L, P, etc.
+
+**Output:**
