@@ -1,3 +1,6 @@
+# Requerimientos de instalación
+* Python 3
+* Bibliotecas externas: PIL, pyautogui
 
 # Interfaz gráfica
 
