@@ -15,14 +15,22 @@
 
 4. Si se quiere que aparezca un cajetín, seleccionar el checkbox "Show Title Block".
 <img width="652" height="422" alt="image" src="https://github.com/user-attachments/assets/e73a4234-629e-4509-9789-f31daa69d4ff" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/22b0e728-eb4d-45a7-a127-b849b9745df2" />
 
 5. Si se quiere agregar el diagrama de conexión de un regulador, panel solar y batería, seleccionar el checkbox "Show regulator"
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/4691ec2b-3de2-47f7-a4c8-27d1ef6fafe2" />
 
 6. Para guardar el diagrama como una imagen (.png), dar click al botón "Save as image"
 
 7. Si se quieren agregar labels adicionales, ir a Tools > Add Tag. Estas se pueden arrastrar para moverlas y se borran con click derecho
 
 <img width="250" height="200" alt="image" src="https://github.com/user-attachments/assets/d6a218dc-7af4-4652-83bb-e10fc5f32c40" />
+
+8. El diagrama se puede realizar en modo compacto en caso que existan muchos sensores y se necesite una representación más perqueña. PAra esto se marca el checkbox "Compact Mode" y aparecerán solo las descripciones de cada cable. 
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/6f5a2fbb-dd0a-46fe-bbc1-06a02318df72" />
+
+
 
 # Editar diagrama
 
