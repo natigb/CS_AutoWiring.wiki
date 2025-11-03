@@ -1,5 +1,4 @@
 # Nuevo diagrama
-
 1. Para crear un diagrama nuevo, ir a File en la barra de menú
 
 <img alt="image" src="https://github.com/user-attachments/assets/1ef2dad1-0080-412f-b535-d52e440fe5d9" />
