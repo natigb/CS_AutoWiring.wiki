@@ -87,3 +87,15 @@ color(2) : (generic_pin(1), generic_pin(2), generic_pin(3)...}
 Los generic_pin se refiere a todos los posibles tipos de pin a los que se podría conectar cada cable, pueden ser: C, VX, H, L, P, etc.
 
 **Output:**
+Esta función retorna una lista en la cual el primer elemento es el objeto del cableado y el segundo elemento es el nombre de la imagen. Tiene la siguiente forma:
+`
+{
+sensor_name(1):{
+datalogger_pin_name(1) : color(1),
+datalogger_pin_name(2) : color(2),...},
+sensor_name(1):{
+datalogger_pin_name(1) : color(1),
+datalogger_pin_name(2) : color(2),...}
+}
+`
+El parámetro port_name se refiere al nombre de los puertos indicados en el archivo ports_coordenates.py. Se pueden ver [aquí](https://github.com/natigb/CS_AutoWiring/wiki/D.-Anexo:-Nomenclatura-de-los-pines-de-los-Dataloggers).
