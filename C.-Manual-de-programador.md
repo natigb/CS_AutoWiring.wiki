@@ -11,15 +11,15 @@ El repositorio tiene los siguientes archivos de interfaz gráfica. El principal 
 
 * add_sensor_gui.py:
 
-<img height="600" alt="image" src="https://github.com/user-attachments/assets/cfccb570-c051-4ccf-ba50-d089a4102309" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/3f98a393-bf28-47e7-9a4d-c00331e899dd" />
 
 * auto_gui.py:
 
-<img height="600" alt="image" src="https://github.com/user-attachments/assets/74e65670-b79d-4909-b63f-88ff89eb0c37" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/cd13b296-8b15-430d-a51b-c8f5f8e75336" />
 
 * edit_gui.py:
 
-<img width="613" height="455" alt="image" src="https://github.com/user-attachments/assets/f4f27157-fe5f-44a4-a613-a0180f167293" />
+<img width="600 alt="image" src="https://github.com/user-attachments/assets/1818dc4a-75d9-4ba5-8085-5bd4e487a915" />
 
 * title_block.py:
 
