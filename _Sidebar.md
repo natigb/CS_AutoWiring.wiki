@@ -27,4 +27,4 @@
 ---
 
 ### 📎 Pin Names
-- [Pin Names](https://github.com/natigb/CS_AutoWiring/wiki/D.-Anexo:-Nomenclatura-de-los-pines-de-los-Dataloggers)
+- [Pin Names](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names)
