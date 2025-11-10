@@ -44,7 +44,7 @@
 
 If you need to change a wire connection to a different port, go to **Tools > Edit** in the menu bar.  
 Port names follow the convention **PortType_PortNumber**.  
-Click [here](https://github.com/natigb/CS_AutoWiring/wiki/D.-Anexo:-Nomenclatura-de-los-pines-de-los-Dataloggers) to view the datalogger pin naming conventions.  
+Click [here](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names) to view the datalogger pin naming conventions.  
 
 <img width="233" height="201" alt="image" src="https://github.com/user-attachments/assets/954395b2-2ac2-4c97-9a2e-bacaa993ccf5" />
 
