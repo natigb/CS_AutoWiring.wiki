@@ -1,30 +1,23 @@
-# CS_AutoWiring Wiki
+# **CS_AutoWiring Wiki**
 
 ---
 
-### 🏠 Home
-- [Home](https://github.com/natigb/CS_AutoWiring/wiki)
+### <img width="35" alt="15166-500" src="https://github.com/user-attachments/assets/17bf07d4-8688-429d-89c9-e42fbeb545ff" /> [Home](https://github.com/natigb/CS_AutoWiring/wiki)
 
-### 🧭 Inicio
-- [Inicio](https://github.com/natigb/CS_AutoWiring/wiki/A.-Inicio)
+### <img width="35" alt="15166-500" src="https://github.com/user-attachments/assets/17bf07d4-8688-429d-89c9-e42fbeb545ff" /> [Inicio](https://github.com/natigb/CS_AutoWiring/wiki/A.-Inicio)
 
 ---
 
-### 📘 Manual de Usuario
-- [Manual de Usuario](https://github.com/natigb/CS_AutoWiring/wiki/B.-Manual-de-Usuario)
+### <img width="35" alt="a" src="https://github.com/user-attachments/assets/fc21382e-082f-440e-81f0-c5e6a6d89c99" /> [Manual de Usuario](https://github.com/natigb/CS_AutoWiring/wiki/B.-Manual-de-Usuario)
 
-### 📗 User Manual
-- [User Manual](https://github.com/natigb/CS_AutoWiring/wiki/B.-User-Manual)
+### <img width="35" alt="a" src="https://github.com/user-attachments/assets/fc21382e-082f-440e-81f0-c5e6a6d89c99" /> [User Manual](https://github.com/natigb/CS_AutoWiring/wiki/B.-User-Manual)
 
 ---
 
-### 💻 Manual de Programador
-- [Manual de Programador](https://github.com/natigb/CS_AutoWiring/wiki/C.-Manual-de-Programador)
+### <img width="35" alt="15168-500" src="https://github.com/user-attachments/assets/ead923eb-cb4e-4381-a5ee-10dcb226aa1e" /> [Manual de Programador](https://github.com/natigb/CS_AutoWiring/wiki/C.-Manual-de-Programador)
 
-### 💾 Programmer Manual
-- [Programmer Manual](https://github.com/natigb/CS_AutoWiring/wiki/C.-Programmer-Manual)
+### <img width="35" alt="15168-500" src="https://github.com/user-attachments/assets/ead923eb-cb4e-4381-a5ee-10dcb226aa1e" /> [Programmer Manual](https://github.com/natigb/CS_AutoWiring/wiki/C.-Programmer-Manual)
 
 ---
 
-### 📎 Pin Names
-- [Pin Names](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names)
+### <img width="35" alt="b" src="https://github.com/user-attachments/assets/6a619e3c-2070-4674-9c80-a1ec19e2625e" /> [Pin Names](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names)
