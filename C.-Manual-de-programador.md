@@ -19,7 +19,8 @@ El repositorio tiene los siguientes archivos de interfaz gráfica. El principal 
 
 * edit_gui.py:
 
-<img width="600 alt="image" src="https://github.com/user-attachments/assets/1818dc4a-75d9-4ba5-8085-5bd4e487a915" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/811c28d4-411b-4556-84df-3ea76ccabf0c" />
+
 
 * title_block.py:
 
@@ -71,7 +72,7 @@ datalogger_pin_name(2) : color,...}
 "datalogger_pin_name(1)": (x, y),
 "datalogger_pin_name(2)": (x, y),...}
 `
-Los posibles datalogger_pin_name se pueden ver [aquí](https://github.com/natigb/CS_AutoWiring/wiki/D.-Anexo:-Nomenclatura-de-los-pines-de-los-Dataloggers).
+Los posibles datalogger_pin_name se pueden ver [aquí](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names).
 
 * sensors: Son los sensores de los que se quiere realizar el diagrama. En el programa este objeto viene como resultado del Frame de auto_gui.py. Tienen la siguiente forma:
 `
@@ -98,4 +99,4 @@ datalogger_pin_name(1) : color(1),
 datalogger_pin_name(2) : color(2),...}
 }
 `
-El parámetro port_name se refiere al nombre de los puertos indicados en el archivo ports_coordenates.py. Se pueden ver [aquí](https://github.com/natigb/CS_AutoWiring/wiki/D.-Anexo:-Nomenclatura-de-los-pines-de-los-Dataloggers).
+El parámetro port_name se refiere al nombre de los puertos indicados en el archivo ports_coordenates.py. Se pueden ver [aquí](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names).
