@@ -74,7 +74,7 @@ datalogger_pin_name(2): color, ...
 "datalogger_pin_name(2)": (x, y), ...
 }`
 
-The possible `datalogger_pin_name` values can be seen [here](https://github.com/natigb/CS_AutoWiring/wiki/D.-Anexo:-Nomenclatura-de-los-pines-de-los-Dataloggers).
+The possible `datalogger_pin_name` values can be seen [here](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names).
 
 * `sensors`: These are the sensors for which the wiring diagram will be generated. In the program, this object comes from the `auto_gui.py` frame. It has the following structure:
 
@@ -105,4 +105,4 @@ datalogger_pin_name(2): color(2), ...
 }
 }`
 
-The parameter `port_name` refers to the port names defined in the `ports_coordenates.py` file. They can be found [here](https://github.com/natigb/CS_AutoWiring/wiki/D.-Anexo:-Nomenclatura-de-los-pines-de-los-Dataloggers).
+The parameter `port_name` refers to the port names defined in the `ports_coordenates.py` file. They can be found [here](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names).
