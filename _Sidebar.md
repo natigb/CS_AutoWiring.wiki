@@ -1,4 +1,4 @@
-# **CS_AutoWiring Wiki**
+<img width="350" alt="Diagrama en blanco - Página 3 (1)" src="https://github.com/user-attachments/assets/95a2804d-8221-4d7f-bdf0-3f0299302d53" />
 
 ---
 
