@@ -100,3 +100,10 @@ datalogger_pin_name(2) : color(2),...}
 }
 `
 El parámetro port_name se refiere al nombre de los puertos indicados en el archivo ports_coordenates.py. Se pueden ver [aquí](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names).
+
+# Mejoras por hacer
+
+* Al realizar un diagrama, se puede entrar a la pantalla en Tools->Edit. Cuando se edita el cableado de un sensor y se pasa a otro, no se guardan los datos a menos que se edite por medio del dropdown. Si se escribe el dato con el teclado se debe guardar cada vez que se cambia entre sensores.
+* Cuando se agrega un sensor o dispositivo nuevo, se debe reiniciar la aplicación, esto se debe a que los imports se hace cuando inicia el main y si se cambia el archivo de dictionary.py no se va a ver reflejado en los sensores hasta que se reinicie.
+* Cada vez que se edita el diagrama, se agrega un sensor, o se cambia a la configuración "Compact Mode" el diagrama vuelve a autogenerar las posiciones y no guarda las anteriores.
+* Para guardar el diagrama se toma un screenshot del frame de wiring por lo que se debe ver el diagrama completo al guardar la imagen.
