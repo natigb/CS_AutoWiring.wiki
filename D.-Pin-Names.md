@@ -9,7 +9,8 @@ Pin Names in order:
 * Power In Connector: GND-, 12V+
 * Interfaces: Ground, MicroSD, Ethernet, USB, RS232, CSIO
 
-<img width="900"  alt="image" src="https://github.com/user-attachments/assets/45e6fc02-8bb4-4445-adb4-06db5fcc9e5d" />
+<img width="900" alt="Diagrama en blanco - Página 3 (6)" src="https://github.com/user-attachments/assets/adf94125-7fed-4acb-bbfd-134baacdc952" />
+
 
 # CR310
 
@@ -18,7 +19,8 @@ Pin Names in order:
 * Bottom connector: GND_1, PLL_1, GND_2, L_3, H_3, GND_3, L_2, H_2, GND_4, L_1, H_1, GND_5
 * Interfaces: Ground, USB, RS232, Ethernet, Antenna
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/5c0b1619-470a-4ca0-a005-044494e23681" />
+<img width="900" alt="Diagrama en blanco - Página 3 (3)" src="https://github.com/user-attachments/assets/a28e6946-3639-446b-a624-f7e24d410b09" />
+
 
 # CR6
 
@@ -28,7 +30,8 @@ Pin Names in order:
 * Power In Connector: Bat-, Bat+, CHG-, CHG+
 * Interfaces: Ground, MicroSD, Ethernet, RS232, CSIO, USB
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/df1d9ed5-bd37-4f0c-ac83-1dd517b6931c" />
+<img width="900" alt="Diagrama en blanco - Página 3 (4)" src="https://github.com/user-attachments/assets/4df127b2-dfe7-42a6-b750-d98bd8a06743" />
+
 
 # CR350
 Pin Names in order: 
@@ -37,4 +40,8 @@ Pin Names in order:
 * Power In Connector: Bat-, Bat+, CHG-, CHG+
 * Interfaces: Ground, RS232, USB, Antenna, WIFI
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/119a6535-1c98-4b02-96a4-162051a11cb0" />
+<img width="900" alt="Diagrama en blanco - Página 3 (5)" src="https://github.com/user-attachments/assets/718c27aa-0925-47f4-b1b8-7abf02ddb997" />
+
+
+# AM16/32B
+<img width="950" alt="Diagrama en blanco - Página 3 (2)" src="https://github.com/user-attachments/assets/d3b26afa-0a2b-4579-84fd-1e287d63a82b" />
