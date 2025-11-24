@@ -28,10 +28,16 @@
 * [Mejoras pendientes](https://github.com/natigb/CS_AutoWiring/wiki/C.-Manual-de-Programador#mejoras-por-hacer)
 
 ### <img width="35" alt="15168-500" src="https://github.com/user-attachments/assets/ead923eb-cb4e-4381-a5ee-10dcb226aa1e" /> [Programmer Manual](https://github.com/natigb/CS_AutoWiring/wiki/C.-Programmer-Manual)
-* [text](url)
-* [text](url)
-* [text](url)
+* [Graphic User Interface](https://github.com/natigb/CS_AutoWiring/wiki/C.-Programmer-Manual#graphical-interface)
+* [Add new datalogger or main device](https://github.com/natigb/CS_AutoWiring/wiki/C.-Programmer-Manual#adding-a-new-datalogger-or-main-device)
+* [Program Logic](https://github.com/natigb/CS_AutoWiring/wiki/C.-Programmer-Manual#logic)
+* [Improvements (ToDo)](https://github.com/natigb/CS_AutoWiring/wiki/C.-Programmer-Manual#improvements-todo)
 
 ---
 
 ### <img width="35" alt="b" src="https://github.com/user-attachments/assets/6a619e3c-2070-4674-9c80-a1ec19e2625e" /> [Pin Names](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names)
+* [CR1000Xe](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names#cr1000xe)
+* [CR310](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names#cr310)
+* [CR6](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names#cr6)
+* [CR350](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names#cr350)
+* [AM16/32B](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names#am1632b)
