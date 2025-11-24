@@ -45,3 +45,6 @@ Para que se actualicen los sensores, es necesario reiniciar el programa por medi
 
 <img width="396" height="370" alt="image" src="https://github.com/user-attachments/assets/4d12a8b6-afde-45a1-b9a4-1377c50d9f30" />
 
+# Dibujo manual de cables
+
+Para ver las instrucciones del dibujo manual de cables click [aquí](https://github.com/natigb/CS_AutoWiring/wiki/E.-Dibujo-manual-de-cables)
