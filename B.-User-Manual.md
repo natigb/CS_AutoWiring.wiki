@@ -1,4 +1,4 @@
-# 🆕 New Diagram
+# New Diagram
 
 1. To create a new diagram, go to **File** in the menu bar.  
 <img alt="image" src="https://github.com/user-attachments/assets/257fe054-e84c-4c2c-aa10-1aa3bffc5fe1" />
@@ -58,3 +58,7 @@ For each sensor, you can define one or more connection protocols with the datalo
 
 To update the list of sensors, restart the program via **File > Restart Program**.  
 <img width="396" height="370" alt="image" src="https://github.com/user-attachments/assets/4d12a8b6-afde-45a1-b9a4-1377c50d9f30" />
+
+# Manual Wire Drawing Mode
+
+Click [here](https://github.com/natigb/CS_AutoWiring/wiki/E.-Manual-Wire-Drawing-Mode) to see instructions on how to draw a cable manually
