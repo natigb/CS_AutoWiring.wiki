@@ -107,7 +107,7 @@ datalogger_pin_name(2): color(2), ...
 
 The parameter `port_name` refers to the port names defined in the `ports_coordenates.py` file. They can be found [here](https://github.com/natigb/CS_AutoWiring/wiki/D.-Pin-Names).
 
-# Improvements
+# Improvements (ToDo)
 
 * When drawing a diagram, you can go to edit screen in Tools->Edit. When you edit the wiring of a sensor and change to another, data won't be stored unless it was edited with the dropdown. If you write new data with the keyboard you have to click Save button before switching sensors.
 * When adding a new sensor or new device, the app has to be restarted. This is because the library imports are at the beginning of the main program an if the dictionary.py is edited, the changes won't be reflected util reset.
