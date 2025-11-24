@@ -4,7 +4,7 @@ NOTE: You can use coordinates instead of pin name in format (x, y)
 
 Pin Names in order: 
 * Top connector: H_1, L_1, GND_1, H_2, L_2, GND_2, VX_1, VX_2, GND_3, H_3, L_3, GND_4, H_4, L_4, GND_5, P_1, GND_6, P_2
-* Central connector: H_5, L_%, GND_7, H_6, L_6, GND_8, VX_3, VX_4, GND_9, H_7, L_7, GND_10, H_8, L_8, GND_11
+* Central connector: H_5, L_5, GND_7, H_6, L_6, GND_8, VX_3, VX_4, GND_9, H_7, L_7, GND_10, H_8, L_8, GND_11
 * Bottom connector: 5V, G_1, SW_1, SW_2, 12V, G_2, C_1, C_2, C_3, C_4, C_5, C_6, RG_1, C_7, C_8, RG_2, G_4
 * Power In Connector: GND-, 12V+
 * Interfaces: Ground, MicroSD, Ethernet, USB, RS232, CSIO
