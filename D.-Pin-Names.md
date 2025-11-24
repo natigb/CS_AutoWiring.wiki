@@ -44,4 +44,10 @@ Pin Names in order:
 
 
 # AM16/32B
-<img width="950" alt="Diagrama en blanco - Página 3 (2)" src="https://github.com/user-attachments/assets/d3b26afa-0a2b-4579-84fd-1e287d63a82b" />
+Pin names in order:
+* Top connector: H_1, L_1, GND_1, H_2, L_2, GND_2, H_3, L_3, GND_3, H_4, L_4, GND_4, H_5, L_5, GND_5, H_6, L_6, GND_6, H_7, L_7, GND_7, H_8, L_8, GND_8, H_9, L_9, GND_9, H_10, L_10, GND_10, H_11, L_11, GND_11, H_12, L_12, GND_12
+* Middle left connector: RES, CLK, G_1, 12V_1
+* Middle right connector: H_0, L_0, GND_0, H_E, L_E, GND_E, H_13, L_13, GND_13, H_14, L_14, GND_14, H_15, L_15, GND_15, H_16, L_16, GND_16, H_17, L_17, GND_17, H_18, L_18, GND_18, H_19, L_19, GND_19, H_20, L_20, GND_20
+* Botton connector: H_21, L_21, GND_21, H_22, L_22, GND_22, H_23, L_23, GND_23, H_24, L_24, GND_24, H_25, L_25, GND_25, H_26, L_26, GND_26, H_27, L_27, GND_27, H_28, L_28, GND_28, H_29, L_29, GND_29, H_30, L_30, GND_30, H_31, L_31, GND_31, H_32, L_32, GND_32
+
+<img width="900" alt="Diagrama en blanco - Página 3 (7)" src="https://github.com/user-attachments/assets/65bac6a2-699c-467c-bcfd-f82677538979" />
