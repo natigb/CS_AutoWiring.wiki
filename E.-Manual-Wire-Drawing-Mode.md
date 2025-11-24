@@ -1,4 +1,4 @@
-# 🧰 Manual Wire Drawing Mode (Wire Mode)
+# Manual Wire Drawing Mode (Wire Mode)
 
 This mode allows you to manually draw wires on the diagram with 90° angles, choose wire colors, move sensors, and delete wires easily.
 
@@ -13,20 +13,19 @@ This mode allows you to manually draw wires on the diagram with 90° angles, cho
 
 ---
 
-## 🎨 Color Picker
-- The color picker appears in a **floating TopLevel window**.
-- It always stays on top of the main interface.
-- You can change the wire color **before or during** drawing.
-- The selected color applies to the next wire you draw.
-
----
-
 # ✨ Wire Mode Controls
 
 ## 🔵 Activate/Deactivate Wire Mode
 | Action | Key | Description |
 |--------|-----|-------------|
 | **Toggle wire drawing mode** | `W` | Activates or deactivates wire mode. When active, sensor dragging is disabled. |
+---
+
+## 🎨 Color Picker
+- The color picker appears in a **floating TopLevel window**.
+- It always stays on top of the main interface.
+- You can change the wire color **before or during** drawing.
+- The selected color applies to the next wire you draw.
 
 ---
 
@@ -62,7 +61,7 @@ This mode allows you to manually draw wires on the diagram with 90° angles, cho
 
 ---
 
-# 📦 Move Sensors
+# Move Sensors
 - Sensors can only be moved when **Wire Mode is OFF**.
 - Left-click and drag a sensor to reposition it.
 
