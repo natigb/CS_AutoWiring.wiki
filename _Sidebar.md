@@ -9,14 +9,28 @@
 ---
 
 ### <img width="35" alt="a" src="https://github.com/user-attachments/assets/fc21382e-082f-440e-81f0-c5e6a6d89c99" /> [Manual de Usuario](https://github.com/natigb/CS_AutoWiring/wiki/B.-Manual-de-Usuario)
+* [Nuevo diagrama](https://github.com/natigb/CS_AutoWiring/wiki/B.-Manual-de-Usuario#nuevo-diagrama)
+* [Editar diagrama](https://github.com/natigb/CS_AutoWiring/wiki/B.-Manual-de-Usuario#editar-diagrama)
+* [Agregar nuevo sensor](https://github.com/natigb/CS_AutoWiring/wiki/B.-Manual-de-Usuario#agregar-nuevo-sensor)
+* [Dibujar un cable](https://github.com/natigb/CS_AutoWiring/wiki/E.-Dibujo-manual-de-cables)
 
 ### <img width="35" alt="a" src="https://github.com/user-attachments/assets/fc21382e-082f-440e-81f0-c5e6a6d89c99" /> [User Manual](https://github.com/natigb/CS_AutoWiring/wiki/B.-User-Manual)
-
+* [New Diagram](https://github.com/natigb/CS_AutoWiring/wiki/B.-User-Manual#new-diagram)
+* [Edit Diagram](https://github.com/natigb/CS_AutoWiring/wiki/B.-User-Manual#%EF%B8%8F-edit-diagram)
+* [Add New Sensor](https://github.com/natigb/CS_AutoWiring/wiki/B.-User-Manual#-add-new-sensor)
+* [Draw Single Wire](https://github.com/natigb/CS_AutoWiring/wiki/E.-Manual-Wire-Drawing-Mode)
 ---
 
 ### <img width="35" alt="15168-500" src="https://github.com/user-attachments/assets/ead923eb-cb4e-4381-a5ee-10dcb226aa1e" /> [Manual de Programador](https://github.com/natigb/CS_AutoWiring/wiki/C.-Manual-de-Programador)
+* [Interfaz gráfica](https://github.com/natigb/CS_AutoWiring/wiki/C.-Manual-de-Programador#interfaz-gr%C3%A1fica)
+* [Agregar un nuevo datalogger o dispositivo principal](https://github.com/natigb/CS_AutoWiring/wiki/C.-Manual-de-Programador#agregar-un-nuevo-datalogger-o-dispositivo-principal)
+* [Lógica del programa](https://github.com/natigb/CS_AutoWiring/wiki/C.-Manual-de-Programador#l%C3%B3gica)
+* [Mejoras pendientes](https://github.com/natigb/CS_AutoWiring/wiki/C.-Manual-de-Programador#mejoras-por-hacer)
 
 ### <img width="35" alt="15168-500" src="https://github.com/user-attachments/assets/ead923eb-cb4e-4381-a5ee-10dcb226aa1e" /> [Programmer Manual](https://github.com/natigb/CS_AutoWiring/wiki/C.-Programmer-Manual)
+* [text](url)
+* [text](url)
+* [text](url)
 
 ---
 
